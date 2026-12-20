@@ -1,14 +1,14 @@
 {
-  "version": "1.8.7",
-  "tag": "v1.8.7",
-  "assetName": "MotionStudio_Setup_v1.8.7.exe",
-  "legacyAssetName": "MotionStudioAI_Setup_v1.8.7.exe",
-  "downloadUrl": "https://github.com/allamin773322-cmd/motionstudio-ai/releases/download/v1.8.7/MotionStudio_Setup_v1.8.7.exe",
-  "size": 173970778,
-  "sha256": "a53ccb3cd877dd268879b7d8fb4078a01ff9b0c8f1a1ed548464253795565a63",
+  "version": "1.8.8",
+  "tag": "v1.8.8",
+  "assetName": "MotionStudio_Setup_v1.8.8.exe",
+  "legacyAssetName": "MotionStudioAI_Setup_v1.8.8.exe",
+  "downloadUrl": "https://github.com/allamin773322-cmd/motionstudio-ai/releases/download/v1.8.8/MotionStudio_Setup_v1.8.8.exe",
+  "size": 173971023,
+  "sha256": "896ba26c7f898495705512c6ec9035174137055e185bdcd9827ed09d09b02a8a",
   "releaseNotes": [
-    "অ্যাপ থেকে আপডেট এখন GitHub-এর যাচাইয়ের সীমায় আটকাবে না — আপডেটের তথ্য ওয়েবসাইট থেকে আসে।",
-    "অ্যাপের নতুন নাম Motion Studio — সেটিংস, API key, প্রজেক্ট আর হিস্ট্রি আগের মতোই থাকবে।"
+    "অ্যাপ থেকে আপডেটের সময় কালো উইন্ডো এসে আটকে যাওয়া ঠিক করা হয়েছে — এখন আপডেট নিজে নিজেই ইনস্টল হয়ে অ্যাপ আবার চালু হবে।",
+    "অ্যাপের নাম Motion Studio — সেটিংস, API key, প্রজেক্ট আর হিস্ট্রি আগের মতোই থাকবে।"
   ],
-  "publishedAt": "2026-12-20T04:36:45Z"
+  "publishedAt": "2026-12-20T05:00:26Z"
 }
