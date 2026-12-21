@@ -1,15 +1,15 @@
 {
-  "version": "1.9.0",
-  "tag": "v1.9.0",
-  "assetName": "MotionStudio_Setup_v1.9.0.exe",
-  "legacyAssetName": "MotionStudioAI_Setup_v1.9.0.exe",
-  "downloadUrl": "https://github.com/allamin773322-cmd/motionstudio-ai/releases/download/v1.9.0/MotionStudio_Setup_v1.9.0.exe",
-  "size": 173975359,
-  "sha256": "b549dfaa571ef20981b1a74565385d99392c55b4f070ccf25d9aeb62a2a2a40e",
+  "version": "1.9.1",
+  "tag": "v1.9.1",
+  "assetName": "MotionStudio_Setup_v1.9.1.exe",
+  "legacyAssetName": "MotionStudioAI_Setup_v1.9.1.exe",
+  "downloadUrl": "https://github.com/allamin773322-cmd/motionstudio-ai/releases/download/v1.9.1/MotionStudio_Setup_v1.9.1.exe",
+  "size": 173980961,
+  "sha256": "1e35b82a47e800ac177dd29eaa94d673322dedbc6e37d1096332b5ba60622638",
   "releaseNotes": [
-    "ফ্রি ক্রেডিট চালু: শুরুতে 25 ক্রেডিট + প্রতিদিন 5টা ভিডিও ফ্রি, ফ্রি ভিডিওতে ওয়াটারমার্ক থাকবে।",
-    "প্রো প্ল্যান: লঞ্চ অফারে সপ্তাহ ৳75, মাস ৳150, বছর ৳1,500 — আনলিমিটেড ভিডিও, ওয়াটারমার্ক নেই। অ্যাকাউন্ট / লাইসেন্স প্যানেল থেকে কিনুন।",
+    "নতুন ৯টি অ্যাবস্ট্রাক্ট লুপ স্টাইল: পরমাণু কক্ষপথ, ওয়ার্প টানেল, ডিএনএ হেলিক্স, চৌকো বোকেহ, তারা কণা, ওয়েভফর্ম বার, নিয়ন ডিস্ক রিং, এলইডি ডট ম্যাট্রিক্স, ভাসমান হীরা।",
+    "ছবি থেকে ভিডিও: ছবি যোগ করে ছবির ইফেক্ট বাছাই করুন — ভাসমান হীরা, বোকেহ, তারা কণা, ওয়ার্প জুম, ধীর জুম-প্যান, ফ্রেম লাইট।",
     "সেটিংস, API key, প্রজেক্ট আর হিস্ট্রি আগের মতোই থাকবে।"
   ],
-  "publishedAt": "2026-12-20T05:23:22Z"
+  "publishedAt": "2026-12-21T11:41:59Z"
 }
