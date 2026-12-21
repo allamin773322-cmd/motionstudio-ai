@@ -1,15 +1,15 @@
 {
-  "version": "1.9.1",
-  "tag": "v1.9.1",
-  "assetName": "MotionStudio_Setup_v1.9.1.exe",
-  "legacyAssetName": "MotionStudioAI_Setup_v1.9.1.exe",
-  "downloadUrl": "https://github.com/allamin773322-cmd/motionstudio-ai/releases/download/v1.9.1/MotionStudio_Setup_v1.9.1.exe",
-  "size": 173980961,
-  "sha256": "1e35b82a47e800ac177dd29eaa94d673322dedbc6e37d1096332b5ba60622638",
+  "version": "1.9.2",
+  "tag": "v1.9.2",
+  "assetName": "MotionStudio_Setup_v1.9.2.exe",
+  "legacyAssetName": "MotionStudioAI_Setup_v1.9.2.exe",
+  "downloadUrl": "https://github.com/allamin773322-cmd/motionstudio-ai/releases/download/v1.9.2/MotionStudio_Setup_v1.9.2.exe",
+  "size": 173981056,
+  "sha256": "e4d65f44b426d346cc00958f9102d396919e1eeea3706e09bac924226c7f5665",
   "releaseNotes": [
-    "নতুন ৯টি অ্যাবস্ট্রাক্ট লুপ স্টাইল: পরমাণু কক্ষপথ, ওয়ার্প টানেল, ডিএনএ হেলিক্স, চৌকো বোকেহ, তারা কণা, ওয়েভফর্ম বার, নিয়ন ডিস্ক রিং, এলইডি ডট ম্যাট্রিক্স, ভাসমান হীরা।",
-    "ছবি থেকে ভিডিও: ছবি যোগ করে ছবির ইফেক্ট বাছাই করুন — ভাসমান হীরা, বোকেহ, তারা কণা, ওয়ার্প জুম, ধীর জুম-প্যান, ফ্রেম লাইট।",
-    "সেটিংস, API key, প্রজেক্ট আর হিস্ট্রি আগের মতোই থাকবে।"
+    "অ্যাবস্ট্রাক্ট লুপ স্টাইলগুলো এখন অনেক পরিষ্কার ও উজ্জ্বল: খাঁটি কালো ব্যাকগ্রাউন্ড, বড় ও ঘন এলিমেন্ট, ঝকঝকে রঙ।",
+    "ওয়ার্প টানেল, ডিএনএ হেলিক্স, ওয়েভফর্ম বার, এলইডি ডট ম্যাট্রিক্সসহ ৯টি স্টাইলই নতুন করে সাজানো, ছবির ইফেক্টও পরিষ্কার।",
+    "ভিডিও এনকোড কোয়ালিটি বাড়ানো হয়েছে। সেটিংস, API key, প্রজেক্ট আর হিস্ট্রি আগের মতোই থাকবে।"
   ],
-  "publishedAt": "2026-12-21T11:41:59Z"
+  "publishedAt": "2026-12-21T12:13:09Z"
 }
