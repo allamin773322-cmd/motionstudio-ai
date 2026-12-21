@@ -1,15 +1,15 @@
 {
-  "version": "1.9.2",
-  "tag": "v1.9.2",
-  "assetName": "MotionStudio_Setup_v1.9.2.exe",
-  "legacyAssetName": "MotionStudioAI_Setup_v1.9.2.exe",
-  "downloadUrl": "https://github.com/allamin773322-cmd/motionstudio-ai/releases/download/v1.9.2/MotionStudio_Setup_v1.9.2.exe",
-  "size": 173981056,
-  "sha256": "e4d65f44b426d346cc00958f9102d396919e1eeea3706e09bac924226c7f5665",
+  "version": "1.9.3",
+  "tag": "v1.9.3",
+  "assetName": "MotionStudio_Setup_v1.9.3.exe",
+  "legacyAssetName": "MotionStudioAI_Setup_v1.9.3.exe",
+  "downloadUrl": "https://github.com/allamin773322-cmd/motionstudio-ai/releases/download/v1.9.3/MotionStudio_Setup_v1.9.3.exe",
+  "size": 173982137,
+  "sha256": "d15d9b7ff75dcdf0a3cb8b8a3ff9b8d47524b4204d72b181ca5579ff6b1fe009",
   "releaseNotes": [
-    "অ্যাবস্ট্রাক্ট লুপ স্টাইলগুলো এখন অনেক পরিষ্কার ও উজ্জ্বল: খাঁটি কালো ব্যাকগ্রাউন্ড, বড় ও ঘন এলিমেন্ট, ঝকঝকে রঙ।",
-    "ওয়ার্প টানেল, ডিএনএ হেলিক্স, ওয়েভফর্ম বার, এলইডি ডট ম্যাট্রিক্সসহ ৯টি স্টাইলই নতুন করে সাজানো, ছবির ইফেক্টও পরিষ্কার।",
+    "অ্যাবস্ট্রাক্ট লুপ স্টাইলগুলো এখন আরও পরিষ্কার: দ্বিগুণ রেজোলিউশনে এঁকে ছোট করা হয়, ডট/রেখা/ধার ঝকঝকে আসে।",
+    "ভাসমান হীরাসহ ৯টি স্টাইলেই ঘন ও গাঢ় ডিটেইল, ছবির ইফেক্টও পরিষ্কার।",
     "ভিডিও এনকোড কোয়ালিটি বাড়ানো হয়েছে। সেটিংস, API key, প্রজেক্ট আর হিস্ট্রি আগের মতোই থাকবে।"
   ],
-  "publishedAt": "2026-12-21T12:13:09Z"
+  "publishedAt": "2026-12-21T13:05:53Z"
 }
